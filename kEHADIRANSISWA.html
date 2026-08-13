@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistem Kehadiran Murid — SMKN 1 Bendo Magetan</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    background-image:
+      linear-gradient(rgba(10, 20, 40, 0.55), rgba(10, 20, 40, 0.55)),
+      url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+
+  header {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  header img.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.55));
+    animation: floatLogo 3.5s ease-in-out infinite;
+  }
+  @keyframes floatLogo {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  header h1 {
+    margin: 16px 0 0;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+  }
+  header p.subjudul {
+    margin: 6px 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+  }
+  nav a.navlink {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 14px 30px;
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  nav a.navlink:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.35);
+    background: rgba(255,255,255,0.32);
+  }
+
+  footer {
+    margin-top: 40px;
+    color: rgba(255,255,255,0.75);
+    font-size: 12px;
+    text-align: center;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="logo.png" alt="Logo Sekolah">
+    <h1>SMKN 1 BENDO MAGETAN</h1>
+    <p class="subjudul">Sistem Rekap Kehadiran Murid</p>
+  </header>
+
+  <nav>
+    <a class="navlink" href="https://script.google.com/macros/s/AKfycbzSrPu557Dmn6z7ziUY34_B5iVrwYXT59Gsrtz5G-jvcYKO69XjBUTMhkLJ5e1JHSUV2w/exec" target="_blank" rel="noopener">Dashboard</a>
+    <a class="navlink" href="https://script.google.com/macros/s/AKfycbzSrPu557Dmn6z7ziUY34_B5iVrwYXT59Gsrtz5G-jvcYKO69XjBUTMhkLJ5e1JHSUV2w/exec" target="_blank" rel="noopener">Input Kehadiran</a>
+    <a class="navlink" href="https://script.google.com/macros/s/AKfycbzSrPu557Dmn6z7ziUY34_B5iVrwYXT59Gsrtz5G-jvcYKO69XjBUTMhkLJ5e1JHSUV2w/exec" target="_blank" rel="noopener">Rekap</a>
+  </nav>
+
+  <footer>
+    &copy; <span id="tahun"></span> SMKN 1 Bendo Magetan
+  </footer>
+
+  <script>
+    document.getElementById('tahun').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
